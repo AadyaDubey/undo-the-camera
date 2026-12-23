@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+submissions/
+.DS_Store
+# organiser files (generator, test answers, reference solution) are released separately
+_organizer/
